@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creativo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 8%;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 18px;
+      background: #ffe500;
+      padding: 5px 10px;
+      border-radius: 3px;
+    }
+
+    .logo span {
+      font-weight: normal;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .btn-nav {
+      background: #1e1e40;
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 3px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .btn-nav:hover {
+      background: #333;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 8%;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      font-weight: bold;
+      line-height: 1.2;
+      border: 2px solid #a64dff;
+      padding: 10px;
+      display: inline-block;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      font-size: 16px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .btn-primary {
+      background: #1e1e40;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #333;
+    }
+
+    .hero-img {
+      max-width: 40%;
+    }
+
+    .hero-img img {
+      width: 100%;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text {
+        max-width: 100%;
+      }
+      .hero-img {
+        max-width: 80%;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">➤ Creativo.</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Portfolio</a>
+      <a href="#">About Us</a>
+      <a href="#" class="btn-nav">GET IN TOUCH</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Where<br>Design Meets<br>Innovation!</h1>
+      <p>Whether you’re a startup looking to establish your brand identity or an established business aiming to refresh your image, we’ve got the creative firepower to make it happen.</p>
+      <a href="#" class="btn-primary">LET'S TALK</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://cdni.iconscout.com/illustration/premium/thumb/creative-team-work-illustration-download-in-svg-png-gif-file-formats--business-idea-project-flat-design-pack-illustrations-4362521.png?f=webp" alt="Creative team illustration">
+    </div>
+  </section>
+
+</body>
+</html>
